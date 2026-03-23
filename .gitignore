@@ -1,0 +1,21 @@
+# Generated preview images
+examples/preview.png
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencies
+node_modules/
+
+# Sensitive files (avoid accidental commit)
+*.pdf
+*.psd
+*.ai
